@@ -1,0 +1,139 @@
+/* Header container */
+.header {
+  width: 100%;
+  background: #fff;
+  padding: 15px 30px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  transition: 0.3s;
+}
+
+.header.active {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Flex layout */
+.scontainer {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between; /* Logo left, nav center, user right */
+  align-items: center;
+  gap: 20px; /* optional spacing */
+}
+
+/* Logo */
+.logo img {
+  height: 50px;
+}
+
+/* Nav center */
+nav {
+  flex: 1; /* take available space to center links */
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center; /* center links horizontally */
+  list-style: none;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  margin: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  text-transform: capitalize;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #933fff;
+}
+
+/* User profile right */
+.account {
+  display: flex;
+  align-items: center;
+}
+
+/* Profile dropdown */
+.profile {
+  position: relative;
+  cursor: pointer;
+}
+
+.profile img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.openProfile {
+  position: absolute;
+  top: 60px;
+  right: 0;
+  width: 250px;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  padding: 10px;
+  border-radius: 8px;
+  z-index: 100;
+}
+
+.openProfile .box {
+  display: flex;
+  align-items: center;
+  padding: 8px 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  background: transparent;
+  border: none;
+  width: 100%;
+}
+
+.openProfile .box:hover {
+  background: rgba(147, 75, 255, 0.1);
+}
+
+.openProfile .icon {
+  font-size: 18px;
+  margin-right: 12px;
+}
+
+.openProfile h4 {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.openProfile .image {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.openProfile .image .img img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  nav ul {
+    display: none;
+  }
+}
