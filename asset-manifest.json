@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/React-JS-Blog-Website/static/css/main.7cca4580.css",
+    "main.js": "/React-JS-Blog-Website/static/js/main.39ac39fb.js",
+    "static/js/453.e1c65463.chunk.js": "/React-JS-Blog-Website/static/js/453.e1c65463.chunk.js",
+    "static/media/b7.jpg": "/React-JS-Blog-Website/static/media/b7.630930152151898b110b.jpg",
+    "static/media/im3.jpeg": "/React-JS-Blog-Website/static/media/im3.cd67b3acd4431486e947.jpeg",
+    "static/media/team3.jpg": "/React-JS-Blog-Website/static/media/team3.9662d02d0417471d86c6.jpg",
+    "static/media/b1.jpg": "/React-JS-Blog-Website/static/media/b1.0adfd622f1e302ba11ca.jpg",
+    "static/media/b6.jpg": "/React-JS-Blog-Website/static/media/b6.d0a38cd6c588ec5c758d.jpg",
+    "static/media/im1.jpg": "/React-JS-Blog-Website/static/media/im1.8fc72ed4be9aac1ce1e2.jpg",
+    "static/media/b4.jpg": "/React-JS-Blog-Website/static/media/b4.f1e655633a73edfe0dab.jpg",
+    "static/media/b10.jpg": "/React-JS-Blog-Website/static/media/b10.6554a832fec4b2be0cb7.jpg",
+    "static/media/team2.jpeg": "/React-JS-Blog-Website/static/media/team2.a735c74f23c12047562a.jpeg",
+    "static/media/im2.jpeg": "/React-JS-Blog-Website/static/media/im2.ebe468c8c8f9420ecb5b.jpeg",
+    "static/media/b2.jpeg": "/React-JS-Blog-Website/static/media/b2.9c3a358179653a8254d4.jpeg",
+    "static/media/b3.jpeg": "/React-JS-Blog-Website/static/media/b3.9c013df6cd1a4f620936.jpeg",
+    "static/media/logo.jpg": "/React-JS-Blog-Website/static/media/logo.d77fd04b7163f5638eb2.jpg",
+    "static/media/b8.jpeg": "/React-JS-Blog-Website/static/media/b8.350ef3e3a78671c67285.jpeg",
+    "index.html": "/React-JS-Blog-Website/index.html",
+    "main.7cca4580.css.map": "/React-JS-Blog-Website/static/css/main.7cca4580.css.map",
+    "main.39ac39fb.js.map": "/React-JS-Blog-Website/static/js/main.39ac39fb.js.map",
+    "453.e1c65463.chunk.js.map": "/React-JS-Blog-Website/static/js/453.e1c65463.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7cca4580.css",
+    "static/js/main.39ac39fb.js"
+  ]
+}
